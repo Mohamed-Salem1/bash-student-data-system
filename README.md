@@ -14,4 +14,4 @@ A professional CLI tool built with Bash to automate student data entry, validati
 chmod +x student_data_system.sh
 
 # Run the script
-./student_data_system.sh
+./data_entry_system.sh
